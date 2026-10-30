@@ -54,6 +54,9 @@
 
   <!-- ====== TEST: dummy perception ====== -->
   <arg name="launch_dummy_perception" default="false" description="To add dummy objects in autoware.launch"/> 
+  <!-- AEB is pointcloud-only by default; dummy objects have no points on the car, so let AEB use objects too -->
+  <arg name="aeb_use_predicted_object_data" default="$(var launch_dummy_perception)" description="AEB also brakes for predicted objects"/>
+  <arg name="aeb_use_pointcloud_data" default="true" description="AEB brakes for the obstacle pointcloud (sim VIL tests set false to match the car)"/>
 
   
   <!-- Global parameters -->
@@ -130,6 +133,8 @@
       <arg name="module_preset" value="$(var control_module_preset)"/>
       <arg name="use_sim_time" value="$(var use_sim_time)"/>
       <arg name="vehicle_model" value="$(var vehicle_model)"/>
+      <arg name="aeb_use_pointcloud_data" value="$(var aeb_use_pointcloud_data)"/>
+      <arg name="aeb_use_predicted_object_data" value="$(var aeb_use_predicted_object_data)"/>
     </include>
   </group>
 
