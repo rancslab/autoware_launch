@@ -1,5 +1,5 @@
 /**:
   ros__parameters:
     update_rate: 30
-    target_acceleration: -2.5
-    target_jerk: -1.5
+    target_acceleration: -5.0   # was -2.5 (stock), -4.5 on 2026-10-30; Mach-E DBW delivered -4.6 for a -5.0 cmd (B2 brake check)
+    target_jerk: -8.0           # was -1.5 (1.7 s to full braking: S8 pedestrian at 16 m was hit)

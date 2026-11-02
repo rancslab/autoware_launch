@@ -19,7 +19,7 @@
     backward:
       start_jerk: -0.1
       min_jerk_mild_stop: -0.3
-      min_jerk: -1.5
+      min_jerk: -3.0          # was -1.5 (VIL 2026-11-02, matches common limit.min_jerk)
       min_acc_mild_stop: -1.0
-      min_acc: -2.5
+      min_acc: -3.0           # was -2.5 (VIL 2026-11-02, matches common limit.min_acc)
       span_jerk: -0.01

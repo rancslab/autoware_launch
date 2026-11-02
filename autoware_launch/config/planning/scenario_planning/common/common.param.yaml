@@ -11,7 +11,7 @@
 
     # constraints to be observed
     limit:
-      min_acc: -2.5         # min deceleration limit [m/ss]
+      min_acc: -3.0         # min deceleration limit [m/ss] (was -2.5; VIL 2026-11-02: sudden obstacles)
       max_acc: 1.0          # max acceleration limit [m/ss]
-      min_jerk: -1.5        # min jerk limit [m/sss]
+      min_jerk: -3.0        # min jerk limit [m/sss] (was -1.5: 2 s to reach the limit at 24 km/h)
       max_jerk: 1.5         # max jerk limit [m/sss]

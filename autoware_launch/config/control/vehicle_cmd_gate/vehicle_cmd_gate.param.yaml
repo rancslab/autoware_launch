@@ -9,7 +9,7 @@
     filter_activated_velocity_threshold: 1.0
     external_emergency_stop_heartbeat_timeout: 0.0
     stop_hold_acceleration: -1.5
-    emergency_acceleration: -2.4
+    emergency_acceleration: -5.0   # was -2.4 (stock), -4.5 on 2026-10-30; matches mrm_emergency_stop_operator target_acceleration
     moderate_stop_service_acceleration: -1.5
     stop_check_duration: 1.0
     nominal:
