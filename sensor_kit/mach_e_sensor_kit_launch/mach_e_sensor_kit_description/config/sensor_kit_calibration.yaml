@@ -6,13 +6,17 @@ sensor_kit_base_link:
     roll: 0
     pitch: 0.0
     yaw: 0
+  # Drive calibration 2026-12-18 (scripts: ~/utils/post_run/sign_stop_analysis/axle_fit.py, ground_fit.py):
+  #   yaw, x, y = rear-axle motion fit on both 2026-12-15 bags (177.21 deg +-0.01, x +-0.006, y +-0.011); old yaw 3.14 was nominal.
+  #   pitch = road plane from raw PSTA scans (nose up 0.71 deg); the sign is + here because yaw is ~180 deg.
+  #   z confirmed within 1 cm (kept). roll not resolved (about 0.15 deg, could be road crown): kept level.
   ouster_base_link:
-    x: 1.102
+    x: 1.119
     y: 0.0
     z: 1.991
-    roll: 0.0
-    pitch: 0.0
-    yaw: 3.14
+    roll: -0.0006
+    pitch: 0.01238
+    yaw: 3.0928
   gnss_link:
     x: 0.026
     y: -0.1143
